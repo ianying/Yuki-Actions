@@ -88948,13 +88948,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 556.7,
+    "latency_ms": 623.3,
     "latency_history": [
-      31.4,
       109.8,
       0.1,
       481.3,
-      556.7
+      556.7,
+      623.3
     ],
     "first_seen": "2026-09-22T02:26:33+00:00",
     "dormant": false,
@@ -123533,11 +123533,12 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 496.2,
+    "latency_ms": 458.3,
     "latency_history": [
       0.2,
       613.4,
-      496.2
+      496.2,
+      458.3
     ],
     "first_seen": "2026-11-24T03:37:18+00:00",
     "dormant": false,
@@ -124021,11 +124022,12 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 605.7,
+    "latency_ms": 281.0,
     "latency_history": [
       0.2,
       453.9,
-      605.7
+      605.7,
+      281.0
     ],
     "first_seen": "2026-11-27T01:17:17+00:00",
     "dormant": false,
@@ -124375,6 +124377,40 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-11-28T14:45:15+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "782df3f4bb0e2e832eecd96a1418cb7809a2386e0e5cb23c3dd97f8f335d7c00": {
+    "link": "vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU&sid=db1a5f5e&fp=chrome&allowInsecure=1#JP%20-%20zhuhai.uk%2003",
+    "protocol": "vless",
+    "host": "139.162.91.182",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-28T23:07:11+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "7bc6fcc24d40198c50b7da4e3b5799b1ac3db37bc50e46488bcd30819fa1ac7b": {
+    "link": "vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms&sid=772bef67&fp=chrome&allowInsecure=1#JP%20-%20zhuhai.uk%2004",
+    "protocol": "vless",
+    "host": "172.105.197.24",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-11-28T23:07:11+00:00",
     "dormant": false,
     "dormant_since": ""
   }
