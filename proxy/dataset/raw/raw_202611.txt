@@ -332,3 +332,6 @@ vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?type=ws&security
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?type=grpc&security=reality&sni=0592efg.us8.h1clayd.click&host=99f2107b03f8&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&fp=edge#US%20-%20zhuhai.uk
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl18.h1clayd.click:443?type=tcp&security=reality&sni=6bf329t.nl18.h1clayd.click&flow=xtls-rprx-vision&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&fp=firefox#IL%20-%20zhuhai.uk
 hysteria2://94262efe-135e-4b79-ba5a-bd8ba221e47c@217.116.172.94:39003?sni=www.bing.com&insecure=1#SG%20-%20zhuhai.uk
+tuic://94262efe-135e-4b79-ba5a-bd8ba221e47c@217.116.172.94:39004?sni=www.bing.com&alpn=h3&allow_insecure=1#SG%20-%20zhuhai.uk
+hysteria2://5fae7807-ade8-487e-94b5-7e4030c26b0f@94.249.225.71:443?sni=nl2.nuvoryxdata.com#NL%20-%20zhuhai.uk%2004
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=frames.larchstatic.com&fp=chrome&flow=xtls-rprx-vision&sid=8c5d1aac44870976&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM#EE%20-%20zhuhai.uk%2001
