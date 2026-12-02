@@ -88948,13 +88948,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 475.1,
+    "latency_ms": 629.2,
     "latency_history": [
-      518.8,
       635.3,
       629.7,
       481.9,
-      475.1
+      475.1,
+      629.2
     ],
     "first_seen": "2026-09-22T02:26:33+00:00",
     "dormant": false,
@@ -123533,13 +123533,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 610.9,
+    "latency_ms": 2197.1,
     "latency_history": [
-      589.9,
       451.9,
       446.6,
       2606.3,
-      610.9
+      610.9,
+      2197.1
     ],
     "first_seen": "2026-11-24T03:37:18+00:00",
     "dormant": false,
@@ -124023,13 +124023,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 450.2,
+    "latency_ms": 285.6,
     "latency_history": [
-      495.5,
       280.7,
       282.2,
       469.1,
-      450.2
+      450.2,
+      285.6
     ],
     "first_seen": "2026-11-27T01:17:17+00:00",
     "dormant": false,
@@ -125008,6 +125008,57 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-01T08:07:29+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "18d6b284db3e1a24f576f123ccf28ebe0a930a8f65942c1da85a2f1ae7b3aded": {
+    "link": "ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.171.1:443#DE%20-%20zhuhai.uk%2001",
+    "protocol": "ss",
+    "host": "47.254.171.1",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-02T09:46:01+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "bc7d2bca1ba3f437ec00fb0c0dee01cde8fb11a408adf8cee4687de1e85847b7": {
+    "link": "vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?security=reality&type=tcp&sni=1.3.3.7&fp=firefox&flow=xtls-rprx-vision&sid=db04ce8bdb8900f1&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI#NL%20-%20zhuhai.uk%2001",
+    "protocol": "vless",
+    "host": "185.134.203.106",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-02T09:46:01+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "ad0b2aedf93a336cf8d9a346372202766bac1c11ec97617d62e0bbca8e93f7c4": {
+    "link": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.148.90:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=7aa271t.es9.h1clayd.click&fp=chrome&pbk=ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE&sid=42426c882c5fcd41&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "196.196.148.90",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-02T09:46:01+00:00",
     "dormant": false,
     "dormant_since": ""
   }
