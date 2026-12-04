@@ -88948,13 +88948,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 580.6,
+    "latency_ms": 509.8,
     "latency_history": [
-      481.9,
       475.1,
       629.2,
       508.9,
-      580.6
+      580.6,
+      509.8
     ],
     "first_seen": "2026-09-22T02:26:33+00:00",
     "dormant": false,
@@ -124023,13 +124023,13 @@
     "fail_count": 0,
     "last_verified": "2026-11-28T00:51:30+00:00",
     "last_ok": "2026-11-28T00:51:30+00:00",
-    "latency_ms": 337.5,
+    "latency_ms": 500.9,
     "latency_history": [
-      469.1,
       450.2,
       285.6,
       490.6,
-      337.5
+      337.5,
+      500.9
     ],
     "first_seen": "2026-11-27T01:17:17+00:00",
     "dormant": false,
@@ -125331,6 +125331,23 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-04T09:23:31+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "67598142b5717c49b1d1b000d56f96e998c3c91f9b42e9d048d25847fee2e2f6": {
+    "link": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=firefox&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "196.242.3.9",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-04T20:05:07+00:00",
     "dormant": false,
     "dormant_since": ""
   }
