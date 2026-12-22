@@ -53499,13 +53499,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 399.0,
+    "latency_ms": 495.4,
     "latency_history": [
-      310.6,
       1010.1,
       535.4,
       519.6,
-      399.0
+      399.0,
+      495.4
     ],
     "first_seen": "2026-08-27T05:47:10+00:00",
     "dormant": false,
@@ -53842,13 +53842,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 735.5,
+    "latency_ms": 561.5,
     "latency_history": [
-      520.5,
       1102.4,
       626.6,
       643.7,
-      735.5
+      735.5,
+      561.5
     ],
     "first_seen": "2026-08-27T17:06:29+00:00",
     "dormant": false,
@@ -76659,13 +76659,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 554.5,
+    "latency_ms": 701.3,
     "latency_history": [
-      617.8,
       616.8,
       517.9,
       565.2,
-      554.5
+      554.5,
+      701.3
     ],
     "first_seen": "2026-09-07T16:51:53+00:00",
     "dormant": false,
@@ -77545,13 +77545,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 642.7,
+    "latency_ms": 501.7,
     "latency_history": [
-      444.2,
       447.5,
       566.4,
       594.0,
-      642.7
+      642.7,
+      501.7
     ],
     "first_seen": "2026-09-08T02:05:15+00:00",
     "dormant": false,
@@ -88948,13 +88948,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 649.4,
+    "latency_ms": 445.2,
     "latency_history": [
-      509.8,
       516.5,
       521.5,
       555.8,
-      649.4
+      649.4,
+      445.2
     ],
     "first_seen": "2026-09-22T02:26:33+00:00",
     "dormant": false,
@@ -104234,13 +104234,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 552.6,
+    "latency_ms": 336.8,
     "latency_history": [
-      334.8,
       309.9,
       391.3,
       428.3,
-      552.6
+      552.6,
+      336.8
     ],
     "first_seen": "2026-10-08T22:39:31+00:00",
     "dormant": false,
@@ -124169,13 +124169,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-17T12:05:39+00:00",
     "last_ok": "2026-12-17T12:05:39+00:00",
-    "latency_ms": 324.8,
+    "latency_ms": 455.8,
     "latency_history": [
-      501.8,
       480.7,
       376.9,
       393.5,
-      324.8
+      324.8,
+      455.8
     ],
     "first_seen": "2026-11-27T01:17:17+00:00",
     "dormant": false,
@@ -132362,6 +132362,40 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-22T04:52:36+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "36895c6746727f61e0f6189835fc0f4953a165f390636e93cef813f83788f7c6": {
+    "link": "vless://73b158d1-ee95-4970-ab37-aa2609612e9f@45.63.127.213:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA&sid=b68f7194&fp=chrome#JP%20-%20zhuhai.uk",
+    "protocol": "vless",
+    "host": "45.63.127.213",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T13:11:41+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "faf8b7d3d927be79ec8e9d30269f98edf4f1b9823ba481409faed2455462e890": {
+    "link": "trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls&sni=186.241.106.5#%E5%B7%B4%E8%A5%BF+V2CROSS.COM",
+    "protocol": "trojan",
+    "host": "186.241.106.5",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-22T13:11:41+00:00",
     "dormant": false,
     "dormant_since": ""
   }
