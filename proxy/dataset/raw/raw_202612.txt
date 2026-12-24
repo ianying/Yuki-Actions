@@ -428,3 +428,7 @@ vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?type=tcp&securit
 vless://54a84681-99f5-4cff-b42a-832746b0877d@[2606:4700:9b08::3676:b5f6]:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#NL%20-%20zhuhai.uk%2005
 vmess://eyJ2IjoiMiIsInBzIjoiSVQgLSB6aHVoYWkudWsiLCJhZGQiOiIyMDIuNTAuMjUzLjY5IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
 vless://54a84681-99f5-4cff-b42a-832746b0877d@[2606:4700:9c60::8945:47f6]:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#NL%20-%20zhuhai.uk%2006
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.238:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#US%20-%20zhuhai.uk
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.139.169:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#US%20-%20zhuhai.uk%2006
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.19.151.219:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#US%20-%20zhuhai.uk%2007
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&security=tls&sni=es1.efv.me&fp=chrome&type=xhttp&host=es1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&mode=stream-one#%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6
