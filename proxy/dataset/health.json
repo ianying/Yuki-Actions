@@ -104234,13 +104234,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T12:53:41+00:00",
     "last_ok": "2026-12-23T12:53:41+00:00",
-    "latency_ms": 498.3,
+    "latency_ms": 310.4,
     "latency_history": [
-      418.6,
       386.8,
       0.2,
       5093.8,
-      498.3
+      498.3,
+      310.4
     ],
     "first_seen": "2026-10-08T22:39:31+00:00",
     "dormant": false,
@@ -121939,13 +121939,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T12:53:41+00:00",
     "last_ok": "2026-12-23T12:53:41+00:00",
-    "latency_ms": 31.5,
+    "latency_ms": 49.4,
     "latency_history": [
-      52.1,
       6.6,
       6.3,
       7.2,
-      31.5
+      31.5,
+      49.4
     ],
     "first_seen": "2026-11-15T22:17:04+00:00",
     "dormant": false,
@@ -124200,13 +124200,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T12:53:41+00:00",
     "last_ok": "2026-12-23T12:53:41+00:00",
-    "latency_ms": 279.2,
+    "latency_ms": 483.1,
     "latency_history": [
-      387.2,
       417.7,
       0.2,
       427.3,
-      279.2
+      279.2,
+      483.1
     ],
     "first_seen": "2026-11-27T01:17:17+00:00",
     "dormant": false,
@@ -132555,11 +132555,12 @@
     "fail_count": 0,
     "last_verified": "2026-12-23T12:53:41+00:00",
     "last_ok": "2026-12-23T12:53:41+00:00",
-    "latency_ms": 190.3,
+    "latency_ms": 131.8,
     "latency_history": [
       0.2,
       294.0,
-      190.3
+      190.3,
+      131.8
     ],
     "first_seen": "2026-12-21T13:49:35+00:00",
     "dormant": false,
@@ -133375,6 +133376,57 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-23T22:25:19+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "f44729e7ec7ada006e221db2f9d59622b37e91d75a46c694f6f2a5a367213a4e": {
+    "link": "vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?type=tcp&security=reality&sni=www.cloudflare.com&flow=xtls-rprx-vision&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&sid=3893b2c91ed5b2e3&fp=firefox#LV%20-%20zhuhai.uk",
+    "protocol": "vless",
+    "host": "195.123.213.218",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-24T04:07:48+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "acfab86d84b169e5880f044260b00d0704e47b60bcad4ffd9428ae61f721e05f": {
+    "link": "vmess://eyJ2IjoiMiIsInBzIjoiVVMgLSB6aHVoYWkudWsgMDQiLCJhZGQiOiIxODUuMjE1LjEzMi44IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==",
+    "protocol": "vmess",
+    "host": "185.215.132.8",
+    "port": 1270,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-24T04:07:48+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "7c83b118a3b039dd15e4a4cdb699d16ddb281fa7953e55506bf1759f53719d4e": {
+    "link": "vless://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?encryption=none&security=tls&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&type=ws&path=%2Fvless#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9",
+    "protocol": "vless",
+    "host": "relieved-alexia-voice-google-7eb68f94.koyeb.app",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-24T04:07:48+00:00",
     "dormant": false,
     "dormant_since": ""
   }
