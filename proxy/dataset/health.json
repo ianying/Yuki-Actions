@@ -133576,13 +133576,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-26T12:07:48+00:00",
     "last_ok": "2026-12-26T12:07:48+00:00",
-    "latency_ms": 143.7,
+    "latency_ms": 127.7,
     "latency_history": [
-      139.5,
       130.5,
       150.8,
       0.2,
-      143.7
+      143.7,
+      127.7
     ],
     "first_seen": "2026-12-21T13:49:35+00:00",
     "dormant": false,
@@ -134600,13 +134600,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-26T12:07:48+00:00",
     "last_ok": "2026-12-26T12:07:48+00:00",
-    "latency_ms": 360.1,
+    "latency_ms": 1237.7,
     "latency_history": [
-      439.8,
       446.4,
       448.9,
       0.2,
-      360.1
+      360.1,
+      1237.7
     ],
     "first_seen": "2026-12-24T12:57:38+00:00",
     "dormant": false,
@@ -135387,10 +135387,11 @@
     "fail_count": 0,
     "last_verified": "2026-12-26T12:07:48+00:00",
     "last_ok": "2026-12-26T12:07:48+00:00",
-    "latency_ms": 2272.2,
+    "latency_ms": 425.0,
     "latency_history": [
       0.2,
-      2272.2
+      2272.2,
+      425.0
     ],
     "first_seen": "2026-12-26T03:51:03+00:00",
     "dormant": false,
@@ -135747,12 +135748,81 @@
     "fail_count": 0,
     "last_verified": "2026-12-26T12:07:48+00:00",
     "last_ok": "2026-12-26T12:07:48+00:00",
-    "latency_ms": 328.6,
+    "latency_ms": 507.8,
     "latency_history": [
       0.2,
-      328.6
+      328.6,
+      507.8
     ],
     "first_seen": "2026-12-26T12:07:30+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "ced29ed3de234584271b473d4e1266dc7303f49eb39204942124487207bfd08d": {
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.9:19999#%E4%BC%8A%E6%9C%97+V2CROSS.COM",
+    "protocol": "ss",
+    "host": "151.244.213.9",
+    "port": 19999,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-26T21:13:48+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "6e430eb9feda0c55b48e5a924659742560b5ecd8d0d327929857d382489e4a07": {
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#%E8%8B%B1%E5%9B%BD+V2CROSS.COM",
+    "protocol": "ss",
+    "host": "82.153.62.145",
+    "port": 19999,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-26T21:13:48+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "74f0621ed7a8b0a93ab38cc3cc9ee9c5851cbf23aa8c207d4598994d5f173280": {
+    "link": "vmess://eyJhZGQiOiAiNjQuMjA0LjE0Ny4xNjEiLCAiYWlkIjogMCwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIlx1N2Y4ZVx1NTZmZCBcdTUyYTBcdTVkZGUiLCAic2N5IjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==",
+    "protocol": "vmess",
+    "host": "64.204.147.161",
+    "port": 1270,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-26T21:13:48+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "de5f16586fe938b527becd72a773534da22e53f3e4f6aaa526935cb22d82a674": {
+    "link": "vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?type=tcp&security=reality&sni=spbu.ru&flow=xtls-rprx-vision&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=qq#NL%20-%20zhuhai.uk%2002",
+    "protocol": "vless",
+    "host": "178.20.46.61",
+    "port": 2053,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-26T21:13:48+00:00",
     "dormant": false,
     "dormant_since": ""
   }
