@@ -133789,13 +133789,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 175.3,
+    "latency_ms": 141.2,
     "latency_history": [
-      143.7,
       127.7,
       170.2,
       0.1,
-      175.3
+      175.3,
+      141.2
     ],
     "first_seen": "2026-12-21T13:49:35+00:00",
     "dormant": false,
@@ -134857,13 +134857,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 290.1,
+    "latency_ms": 857.0,
     "latency_history": [
-      360.1,
       1237.7,
       350.2,
       0.1,
-      290.1
+      290.1,
+      857.0
     ],
     "first_seen": "2026-12-24T12:57:38+00:00",
     "dormant": false,
@@ -135676,13 +135676,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 275.3,
+    "latency_ms": 431.3,
     "latency_history": [
-      2272.2,
       425.0,
       343.2,
       0.1,
-      275.3
+      275.3,
+      431.3
     ],
     "first_seen": "2026-12-26T03:51:03+00:00",
     "dormant": false,
@@ -136056,13 +136056,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 302.4,
+    "latency_ms": 532.3,
     "latency_history": [
-      328.6,
       507.8,
       394.3,
       0.1,
-      302.4
+      302.4,
+      532.3
     ],
     "first_seen": "2026-12-26T12:07:30+00:00",
     "dormant": false,
@@ -136424,6 +136424,23 @@
       92.3
     ],
     "first_seen": "2026-12-27T12:21:37+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "15f1286aa52ab08f9198d9c8bcf7266a0fdbca933d257898c41c807a9a81cfe4": {
+    "link": "vmess://eyJhZGQiOiAiMTUxLjI0NC4yMTMuNjAiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjExMzcxIiwgInBzIjogIlx1NGYwYVx1NjcxNyBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9",
+    "protocol": "vmess",
+    "host": "151.244.213.60",
+    "port": 11371,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-27T21:41:53+00:00",
     "dormant": false,
     "dormant_since": ""
   }
