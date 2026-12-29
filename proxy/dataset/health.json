@@ -133789,13 +133789,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 305.7,
+    "latency_ms": 175.6,
     "latency_history": [
-      141.2,
       31.2,
       171.8,
       177.9,
-      305.7
+      305.7,
+      175.6
     ],
     "first_seen": "2026-12-21T13:49:35+00:00",
     "dormant": false,
@@ -134857,13 +134857,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 1591.2,
+    "latency_ms": 402.9,
     "latency_history": [
-      857.0,
       459.7,
       392.9,
       265.6,
-      1591.2
+      1591.2,
+      402.9
     ],
     "first_seen": "2026-12-24T12:57:38+00:00",
     "dormant": false,
@@ -135676,13 +135676,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 382.9,
+    "latency_ms": 348.5,
     "latency_history": [
-      431.3,
       415.1,
       339.0,
       259.7,
-      382.9
+      382.9,
+      348.5
     ],
     "first_seen": "2026-12-26T03:51:03+00:00",
     "dormant": false,
@@ -136056,13 +136056,13 @@
     "fail_count": 0,
     "last_verified": "2026-12-27T12:21:53+00:00",
     "last_ok": "2026-12-27T12:21:53+00:00",
-    "latency_ms": 348.0,
+    "latency_ms": 410.0,
     "latency_history": [
-      532.3,
       469.2,
       395.7,
       306.0,
-      348.0
+      348.0,
+      410.0
     ],
     "first_seen": "2026-12-26T12:07:30+00:00",
     "dormant": false,
@@ -137070,6 +137070,57 @@
     "latency_ms": 0.0,
     "latency_history": [],
     "first_seen": "2026-12-29T14:13:43+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "f4a662f3b1ee088c5085ee303d4f71f02338b30d2facb600f8dca6a0412803b0": {
+    "link": "vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&host=sirnichki.online&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM",
+    "protocol": "vless",
+    "host": "45.194.66.124",
+    "port": 10443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:Pawdroid/Free-servers",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-29T22:56:59+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "18e923148f38a63ae381cb25b706bbde036ec5ad9d9d7149062227ee3a016ae8": {
+    "link": "anytls://501360df-b016-4a2f-afad-bfc224b19253@male.windd.pics:34027/?insecure=1&udp=1#DE%20-%20zhuhai.uk",
+    "protocol": "anytls",
+    "host": "male.windd.pics",
+    "port": 34027,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-29T22:56:59+00:00",
+    "dormant": false,
+    "dormant_since": ""
+  },
+  "0012441b7d09cd7245766f389597c59a643e4682c556a65bac46ee4cab77af2e": {
+    "link": "vless://93cd0a98-d0f4-4d4b-87af-e026bdf3d131@151.243.137.69:443?type=tcp&security=reality&sni=www.ubuntu.com&flow=xtls-rprx-vision&pbk=N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI&sid=6e2db02bd362b772&fp=chrome#BR%20-%20zhuhai.uk",
+    "protocol": "vless",
+    "host": "151.243.137.69",
+    "port": 443,
+    "country": "",
+    "source_repo": "",
+    "source_tag": "github:zhuhaiuk/free-nodes",
+    "fail_count": 0,
+    "last_verified": "",
+    "last_ok": "",
+    "latency_ms": 0.0,
+    "latency_history": [],
+    "first_seen": "2026-12-29T22:56:59+00:00",
     "dormant": false,
     "dormant_since": ""
   }
